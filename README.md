@@ -3,6 +3,6 @@ Amongus collaboration activity
 #Among IT
 
 Crew Status:
--Navigation:
+-Navigation: Active
 -Cafeteria:
 -Reactor:
