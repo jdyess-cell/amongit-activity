@@ -4,5 +4,5 @@ Amongus collaboration activity
 
 Crew Status:
 -Navigation:
--Cafeteria:
+-Cafeteria: Need Better pay
 -Reactor:
