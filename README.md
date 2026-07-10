@@ -5,4 +5,4 @@ Amongus collaboration activity
 Crew Status:
 -Navigation:
 -Cafeteria:
--Reactor:
+-Reactor:Blow Up
